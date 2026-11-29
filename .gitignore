@@ -1,0 +1,9 @@
+build/
+*.o
+*.a
+
+leveldb/
+
+.vscode/
+
+compile_commands.json
