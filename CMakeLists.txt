@@ -34,3 +34,6 @@ target_link_libraries(raftkv_core PUBLIC crc32c)
 add_executable(raftkv src/main.cpp)
 target_compile_options(raftkv PRIVATE -Wall -Wextra)
 target_link_libraries(raftkv PRIVATE raftkv_core)
+
+enable_testing()
+add_subdirectory(tests)
